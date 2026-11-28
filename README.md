@@ -124,34 +124,34 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 42.4** — developing · rubric 0.28.0 · scored 2026-11-22
+**Kin Score 41.4** — developing · rubric 0.30.0 · scored 2026-11-27
 
 | Facet | Score |
 |---|---|
-| Discoverability | 76.8 |
-| Contract quality | 50.3 |
-| Contract governance | 65.5 |
+| Discoverability | 91.1 |
+| Contract quality | 54.5 |
+| Contract governance | 31.8 |
 | Operational transparency | 7.1 |
-| Developer ergonomics | 52.4 |
+| Developer ergonomics | 58.8 |
 | Access clarity | 17.0 |
 
-**Agent readiness 37.6** — agent-ready
+**Agent readiness 36.6** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
-| Agentic Access | unknown |
-| Reversibility Documented | — |
-| MCP Server | documented (partial credit) |
+| Agentic Access | derived (partial credit) |
+| Reversibility Documented | documented (partial credit) |
+| MCP Server | — |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
 | Error Semantics | derived (partial credit) |
 | OpenAPI Examples | verified |
 | Rate Limit Signal | — |
-| Event Surface Described | unknown |
-| Agent Skills | — |
+| Event Surface Described | verified |
+| Agent Skills | unknown |
 | Well Known Catalog | yes |
-| Consent Identity | — |
+| Consent Identity | deployed |
 | Agent Card | — |
 | Dry Run Mode | — |
 | Delegated Identity | — |
@@ -161,6 +161,10 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Pagination Ratio | — |
 | Operation Distinctiveness | distinct |
 | MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 15.8** — Payments
 
